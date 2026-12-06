@@ -1,31 +1,14 @@
-# Anglicka Gramatika Web
+# Anglická Gramatika - Web
 
-This is the official website for the **Anglicka Gramatika** program, designed to showcase the application and provide the installation files.
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fpeterfromslovakia.github.io%2FAnglicka-Gramatika-web%2F&label=web)](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
+[![Program](https://img.shields.io/badge/program-Anglick%C3%A1%20Gramatika-blue?logo=github)](https://github.com/peterfromslovakia/Anglicka-Gramatika)
 
-## Website
+Webová prezentácia programu **Anglická Gramatika** - nástroja na precvičovanie anglickej gramatiky a časov pre Windows.
 
-You can visit the website at this link:
-👉 [https://peterfromslovakia.github.io/Anglicka-Gramatika-web/](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
+## Stránka
 
-The website contains basic information about the application and allows users to download the installation files.
+[https://peterfromslovakia.github.io/Anglicka-Gramatika-web/](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
 
-## Additional Information
+## Program
 
-To learn more about the program and its source code, visit the repository:
-👉 [https://github.com/peterfromslovakia/Anglicka-Gramatika](https://github.com/peterfromslovakia/Anglicka-Gramatika)
-
-# Anglická Gramatika Web
-
-Toto je oficiálna webstránka programu **Anglická Gramatika**, ktorá slúži na jeho prezentáciu a poskytnutie inštalačných súborov.
-
-## Webová stránka
-
-Webstránku si môžete pozrieť na tomto odkaze:
-👉 [https://peterfromslovakia.github.io/Anglicka-Gramatika-web/](https://peterfromslovakia.github.io/Anglicka-Gramatika-web/)
-
-Stránka obsahuje základné informácie o aplikácii a možnosť stiahnuť si inštalačné súbory.
-
-## Ďalšie informácie
-
-Ak sa chcete dozvedieť viac o programe a jeho zdrojových kódoch, navštívte repozitár:
-👉 [https://github.com/peterfromslovakia/Anglicka-Gramatika](https://github.com/peterfromslovakia/Anglicka-Gramatika)
+Zdrojový kód a inštalačné súbory: [peterfromslovakia/Anglicka-Gramatika](https://github.com/peterfromslovakia/Anglicka-Gramatika)
